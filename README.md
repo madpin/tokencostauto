@@ -3660,7 +3660,7 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | meta/muse-spark-1.1                                                          | $1.25                             | $4.25                                 |         1.04858e+06 |    131072           |
 | gemini/gemini-omni-flash-preview                                             | $1.5                              | $9                                    |    131072           |     65536           |
 | gemini-omni-flash-preview                                                    | $1.5                              | $9                                    |    131072           |     57920           |
-| bedrock_mantle/openai.gpt-5.6-sol                                            | $4.4                              | $22                                   |    922000           |    128000           |
+| bedrock_mantle/openai.gpt-5.6-sol                                            | $5.5                              | $33                                   |    922000           |    128000           |
 | bedrock_mantle/openai.gpt-5.6-terra                                          | $2.2                              | $13.2                                 |    922000           |    128000           |
 | bedrock_mantle/openai.gpt-5.6-luna                                           | $0.22                             | $1.32                                 |    922000           |    128000           |
 | gemini-3.5-flash-lite                                                        | $0.3                              | $2.5                                  |         1.04858e+06 |     65536           |
@@ -3872,8 +3872,8 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | fal_ai/high/3840-x-2160/openai/gpt-image-2/edit                              | --                                | --                                    |       nan           |       nan           |
 | scx-ai/GLM-5.2                                                               | $0.61                             | $1.98                                 |         1.04858e+06 |    131072           |
 | scx-ai/Qwen3.8-Max                                                           | $1.65                             | $4.99                                 |         1e+06       |    131072           |
-| us.openai.gpt-5.6-sol                                                        | $4.4                              | $22                                   |    922000           |    128000           |
-| global.openai.gpt-5.6-sol                                                    | $4                                | $20                                   |    922000           |    128000           |
+| us.openai.gpt-5.6-sol                                                        | $5.5                              | $33                                   |    922000           |    128000           |
+| global.openai.gpt-5.6-sol                                                    | $5                                | $30                                   |    922000           |    128000           |
 | us.openai.gpt-5.6-terra                                                      | $2.2                              | $13.2                                 |    922000           |    128000           |
 | global.openai.gpt-5.6-terra                                                  | $2                                | $12                                   |    922000           |    128000           |
 | us.openai.gpt-5.6-luna                                                       | $0.22                             | $1.32                                 |    922000           |    128000           |
@@ -4271,8 +4271,8 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | bedrock_mantle/us-gov-east-1/openai.gpt-5.4                                  | $3.38                             | $20.25                                |    922000           |    128000           |
 | azure/us-gov/gpt-5.1                                                         | $1.72                             | $13.75                                |    272000           |    128000           |
 | azure/us-gov/o3-mini                                                         | $1.51                             | $6.05                                 |    200000           |    100000           |
-| azure/us-gov/text-embedding-3-large                                          | $0.16                             | $0                                    |      8191           |       nan           |
-| azure/us-gov/text-embedding-3-small                                          | $0.02                             | $0                                    |      8191           |       nan           |
+| azure/us-gov/text-embedding-3-large                                          | $0.16                             | $0                                    |      8192           |       nan           |
+| azure/us-gov/text-embedding-3-small                                          | $0.02                             | $0                                    |      8192           |       nan           |
 | cloudflare/@cf/openai/whisper                                                | --                                | --                                    |       nan           |       nan           |
 | cloudflare/@cf/openai/whisper-large-v3-turbo                                 | --                                | --                                    |       nan           |       nan           |
 | openai/gpt-6-astra                                                           | $10                               | $50                                   |    922000           |    128000           |
@@ -5603,7 +5603,7 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | gemini/gemini-4-argon                                                        | $4                                | $20                                   |         1.04858e+06 |         1.04858e+06 |
 | vertex_ai/gemini-4-argon                                                     | $4                                | $20                                   |         1.04858e+06 |         1.04858e+06 |
 | vertex_ai/gemini-4-argon-cyber-permissive                                    | $4                                | $20                                   |         1.04858e+06 |         1.04858e+06 |
-| github_copilot/gemini-4-argon                                                | $2                                | $10                                   |    983040           |     65536           |
+| github_copilot/gemini-4-argon                                                | $4                                | $20                                   |    983040           |     65536           |
 | dashscope/wan3.0-video                                                       | --                                | --                                    |       nan           |       nan           |
 | dashscope/wan3.0-video-prime                                                 | --                                | --                                    |       nan           |       nan           |
 | dashscope/happyhorse-1.1-t2v                                                 | --                                | --                                    |       nan           |       nan           |
@@ -5706,7 +5706,7 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | xai/grok-voice-2.0                                                           | --                                | --                                    |       nan           |       nan           |
 | together_ai/nvidia/NVIDIA-Nemotron-3.5-Super-VL                              | $0.15                             | $0.5                                  |    262144           |    262144           |
 | jp.amazon.nova-2-lite-v1:0                                                   | $0.4                              | $3.31                                 |         1e+06       |     64000           |
-| vertex_ai/deepseek-ai/deepseek-v4.1-flash-maas                               | $0.3                              | $1.2                                  |         1.04858e+06 |         1.04858e+06 |
+| vertex_ai/deepseek-ai/deepseek-v4.1-flash-maas                               | $0.3                              | $1.2                                  |         1.04858e+06 |    393216           |
 | azure_ai/claude-opus-5-5-fast                                                | $8                                | $40                                   |         1e+06       |    128000           |
 | baseten/meta-models/muse-spark-open                                          | $1.25                             | $4.25                                 |         1.04858e+06 |         1.04858e+06 |
 | baseten/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B                        | $0.2                              | $0.5                                  |         1.04858e+06 |         1.04858e+06 |
@@ -5724,7 +5724,7 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | baseten/reflection/Beam-1.0                                                  | $0.4                              | $1.2                                  |         1.04858e+06 |    131072           |
 | nebius/reflection/beam                                                       | $0.25                             | $1                                    |         1.04858e+06 |         1.04858e+06 |
 | databricks/system.ai.deepseek-v4-flash-0731                                  | --                                | --                                    |       nan           |       nan           |
-| databricks/system.ai.kimi-k3                                                 | --                                | --                                    |       nan           |       nan           |
+| databricks/system.ai.kimi-k3                                                 | $3                                | $15                                   |         1e+06       |         1.04858e+06 |
 | perplexity/pplx-decider-v1.2                                                 | $0.02                             | $0                                    |    262144           |       nan           |
 | perplexity/pplx-decider-latest                                               | --                                | --                                    |       nan           |       nan           |
 | perplexity/pplx-decider-flash-v1.2                                           | $0.01                             | $0                                    |    262144           |       nan           |
@@ -5946,7 +5946,7 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | databricks/databricks-grok-4-7                                               | $2.5                              | $7.5                                  |    500000           |    500000           |
 | databricks/databricks-kimi-k2-7                                              | $0.95                             | $4                                    |    262144           |    262144           |
 | fireworks_ai/accounts/fireworks/routers/spot-deepseek-v4-flash               | $0.07                             | $0.14                                 |         1.04858e+06 |    384000           |
-| fireworks_ai/accounts/fireworks/routers/kimi-k3-spot                         | $2.1                              | $10.5                                 |         1.04858e+06 |    131072           |
+| fireworks_ai/accounts/fireworks/routers/kimi-k3-spot                         | $1.5                              | $7.5                                  |         1.04858e+06 |    131072           |
 | fireworks_ai/accounts/fireworks/routers/glm-5p3-spot                         | $0.7                              | $2.2                                  |         1.04858e+06 |    128000           |
 | fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-spot             | $0.15                             | $0.6                                  |         1.04858e+06 |    393216           |
 | fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot        | $0.15                             | $0.6                                  |         1.04858e+06 |    393216           |
@@ -6087,7 +6087,7 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | azure/gpt-realtime-whisper-2026-05-06                                        | --                                | --                                    |     32000           |      4096           |
 | azure/gpt-realtime-whisper-2026-05-07                                        | --                                | --                                    |     32000           |      4096           |
 | azure_ai/claude-mythos-5-1                                                   | $10                               | $50                                   |         1e+06       |    128000           |
-| perplexity/google/gemini-4-argon                                             | $2                                | $10                                   |       nan           |       nan           |
+| perplexity/google/gemini-4-argon                                             | $4                                | $20                                   |       nan           |       nan           |
 | perplexity/perplexity/nemotron-3.5-super-120b-a12b                           | $0.2                              | $0.5                                  |       nan           |       nan           |
 | nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017                                  | $0.3                              | $1.2                                  |         1.04858e+06 |       nan           |
 | nebius/meta-models/muse-spark-open                                           | $1.25                             | $4.25                                 |         1.04858e+06 |       nan           |
@@ -7505,7 +7505,7 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | fal_ai/google/nano-banana-latest/edit                                        | --                                | --                                    |       nan           |       nan           |
 | runwayml/seedance-latest                                                     | --                                | --                                    |       nan           |       nan           |
 | azure_ai/deepseek-v4.1-flash-1017                                            | $0.3                              | $1.2                                  |         1e+06       |    128000           |
-| perplexity/google/gemini-4-carbon                                            | $2                                | $10                                   |       nan           |       nan           |
+| perplexity/google/gemini-4-carbon                                            | $4                                | $20                                   |       nan           |       nan           |
 | perplexity/anthropic/claude-fable-5-2                                        | $8                                | $40                                   |       nan           |       nan           |
 | gemini/nano-banana-latest                                                    | --                                | --                                    |       nan           |       nan           |
 | vertex_ai/nano-banana-latest                                                 | --                                | --                                    |       nan           |       nan           |
@@ -8823,9 +8823,50 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | global.openai.gpt-6-cyber                                                    | $20                               | $100                                  |    922000           |    128000           |
 | bedrock_mantle/openai.gpt-6-cyber                                            | $22                               | $110                                  |    922000           |    128000           |
 | baseten/zai-org/GLM-5.4                                                      | $1.4                              | $4.4                                  |         1.04858e+06 |    262144           |
-| vertex_ai/deepseek-ai/deepseek-v4.1-flash-1017-maas                          | $0.3                              | $1.2                                  |         1.04858e+06 |         1.04858e+06 |
+| vertex_ai/deepseek-ai/deepseek-v4.1-flash-1017-maas                          | $0.3                              | $1.2                                  |         1.04858e+06 |    393216           |
 | gemini/gemini-4-live                                                         | $0.75                             | $4.5                                  |    131072           |     65536           |
-| gemini/gemini-4-live-translate                                               | $3.5                              | $21                                   |     16384           |     32768           |
+| gemini/gemini-4-live-translate                                               | --                                | --                                    |     16384           |     32768           |
+| azure_ai/eu/grok-4-1-fast-non-reasoning                                      | $0.22                             | $0.55                                 |    128000           |    128000           |
+| azure_ai/us/grok-4-1-fast-non-reasoning                                      | $0.22                             | $0.55                                 |    128000           |    128000           |
+| azure_ai/eu/grok-4-1-fast-reasoning                                          | $0.22                             | $0.55                                 |    128000           |    128000           |
+| azure_ai/us/grok-4-1-fast-reasoning                                          | $0.22                             | $0.55                                 |    128000           |    128000           |
+| fal_ai/fal-ai/hunyuan3d-v3/text-to-3d                                        | --                                | --                                    |       nan           |       nan           |
+| fal_ai/fal-ai/hunyuan3d-v3/image-to-3d                                       | --                                | --                                    |       nan           |       nan           |
+| fal_ai/meshy/v7.1/text-to-3d                                                 | --                                | --                                    |       nan           |       nan           |
+| fal_ai/meshy/v7.1/image-to-3d                                                | --                                | --                                    |       nan           |       nan           |
+| fal_ai/meshy/v7.1/multi-image-to-3d                                          | --                                | --                                    |       nan           |       nan           |
+| fal_ai/tripo3d/h3.1/text-to-3d                                               | --                                | --                                    |       nan           |       nan           |
+| fal_ai/tripo3d/h3.1/image-to-3d                                              | --                                | --                                    |       nan           |       nan           |
+| fal_ai/tripo3d/h3.1/multiview-to-3d                                          | --                                | --                                    |       nan           |       nan           |
+| mistral/zai-glm-5-4                                                          | $1.4                              | $4.4                                  |         1.04858e+06 |    128000           |
+| nebius/zai-org/GLM-5.4                                                       | $1.4                              | $4.4                                  |         1.04858e+06 |       nan           |
+| nvidia_nim/thinkingmachines/inkling-2-small                                  | --                                | --                                    |         1.04858e+06 |    131072           |
+| scx-ai/GLM-5.4                                                               | $1.4                              | $4.4                                  |         1.04858e+06 |    131072           |
+| zoom_ai/add-on/diarization                                                   | --                                | --                                    |       nan           |       nan           |
+| zoom_ai/add-on/language_detection                                            | --                                | --                                    |       nan           |       nan           |
+| zoom_ai/add-on/text_polishing                                                | --                                | --                                    |       nan           |       nan           |
+| zoom_ai/auto                                                                 | --                                | --                                    |       nan           |       nan           |
+| zoom_ai/whisper                                                              | --                                | --                                    |       nan           |       nan           |
+| zoom_ai/zoom-scribe-ar                                                       | --                                | --                                    |       nan           |       nan           |
+| zoom_ai/zoom-scribe-de                                                       | --                                | --                                    |       nan           |       nan           |
+| zoom_ai/zoom-scribe-en                                                       | --                                | --                                    |       nan           |       nan           |
+| zoom_ai/zoom-scribe-en-pro                                                   | --                                | --                                    |       nan           |       nan           |
+| zoom_ai/zoom-scribe-es                                                       | --                                | --                                    |       nan           |       nan           |
+| zoom_ai/zoom-scribe-fr                                                       | --                                | --                                    |       nan           |       nan           |
+| zoom_ai/zoom-scribe-it                                                       | --                                | --                                    |       nan           |       nan           |
+| zoom_ai/zoom-scribe-ja                                                       | --                                | --                                    |       nan           |       nan           |
+| zoom_ai/zoom-scribe-ko                                                       | --                                | --                                    |       nan           |       nan           |
+| zoom_ai/zoom-scribe-multilingual                                             | --                                | --                                    |       nan           |       nan           |
+| zoom_ai/zoom-scribe-pt                                                       | --                                | --                                    |       nan           |       nan           |
+| zoom_ai/zoom-scribe-zh                                                       | --                                | --                                    |       nan           |       nan           |
+| elevenlabs/scribe_v3_live                                                    | --                                | --                                    |       nan           |       nan           |
+| elevenlabs/scribe_v3_live/keyterms                                           | --                                | --                                    |       nan           |       nan           |
+| runwayml/eleven_v4_turbo                                                     | --                                | --                                    |       nan           |       nan           |
+| together_ai/stepfun-ai/Step-5                                                | $1                                | $2.7                                  |         1.04858e+06 |         1.04858e+06 |
+| fal_ai/blackforestlabs/flux-3.1/text-to-image                                | --                                | --                                    |       nan           |       nan           |
+| fal_ai/blackforestlabs/flux-3.1/edit-image                                   | --                                | --                                    |       nan           |       nan           |
+| fal_ai/blackforestlabs/flux-3.1/fast/text-to-image                           | --                                | --                                    |       nan           |       nan           |
+| fal_ai/blackforestlabs/flux-3.1/fast/edit-image                              | --                                | --                                    |       nan           |       nan           |
 
 <!-- PRICING_TABLE_END -->
 
