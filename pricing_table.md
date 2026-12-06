@@ -8799,3 +8799,7 @@
 | lyceum/qwen/qwen3.8-27b-instant                                              | $0.4                              | $2.4                                  |    262144           |     65536           |
 | lyceum/qwen/qwen3.8-2.4t-a95b                                                | $2.5                              | $6                                    |    262144           |     65536           |
 | lyceum/qwen/qwen3-embedding-8b                                               | $0.02                             | $0                                    |     32768           |       nan           |
+| fal_ai/fal-ai/rife/exr                                                       | --                                | --                                    |       nan           |       nan           |
+| fal_ai/baidu/unlimited-svg                                                   | --                                | --                                    |       nan           |       nan           |
+| fal_ai/kandinsky/image-sr/v2                                                 | --                                | --                                    |       nan           |       nan           |
+| fal_ai/kandinsky/video-sr/v2                                                 | --                                | --                                    |       nan           |       nan           |
