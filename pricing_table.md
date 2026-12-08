@@ -8803,3 +8803,6 @@
 | fal_ai/baidu/unlimited-svg                                                   | --                                | --                                    |       nan           |       nan           |
 | fal_ai/kandinsky/image-sr/v2                                                 | --                                | --                                    |       nan           |       nan           |
 | fal_ai/kandinsky/video-sr/v2                                                 | --                                | --                                    |       nan           |       nan           |
+| fal_ai/alibaba/happy-wan/text-to-video                                       | --                                | --                                    |       nan           |       nan           |
+| fal_ai/alibaba/happy-wan/image-to-video                                      | --                                | --                                    |       nan           |       nan           |
+| databricks/system.ai.amazon-ergo-1-0                                         | $0                                | $0                                    |    868928           |    131072           |
