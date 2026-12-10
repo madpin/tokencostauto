@@ -4083,7 +4083,7 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | gemini/gemma-4-26b-a4b-it                                                    | $0                                | $0                                    |    262144           |     32768           |
 | gemini/gemma-4-31b-it                                                        | $0                                | $0                                    |    262144           |     32768           |
 | moonshot/kimi-k2.7-code                                                      | $0.95                             | $4                                    |    262144           |    262144           |
-| together_ai/zai-org/GLM-5.3                                                  | $1.4                              | $4.4                                  |         1.04858e+06 |    128000           |
+| together_ai/zai-org/GLM-5.3                                                  | $1.26                             | $3.96                                 |         1.04858e+06 |    128000           |
 | vertex_ai/veo-3.1-lite-generate-001                                          | --                                | --                                    |      1024           |       nan           |
 | zai/glm-5.3-flash                                                            | $0.15                             | $0.5                                  |         1.04858e+06 |    128000           |
 | vertex_ai/gemini-3.5-transcribe-preview                                      | $2                                | $12                                   |       nan           |       nan           |
@@ -9045,6 +9045,42 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | gemini-nano-banana-3                                                         | $1.5                              | $7.5                                  |    131072           |     65536           |
 | vertex_ai/gemini-nano-banana-3                                               | $1.5                              | $7.5                                  |    131072           |     65536           |
 | meta/muse-ember-1.1                                                          | $0                                | $0                                    |         1.04858e+06 |    524288           |
+| nvidia_nim/thinkingmachines/inkling-2-mini                                   | --                                | --                                    |         1.04858e+06 |       nan           |
+| fal_ai/google/nano-banana-3                                                  | --                                | --                                    |       nan           |       nan           |
+| fal_ai/google/nano-banana-3/edit                                             | --                                | --                                    |       nan           |       nan           |
+| fal_ai/google/nano-banana-3/dense-perception                                 | --                                | --                                    |       nan           |       nan           |
+| fal_ai/google/nano-banana-3/layer-decomposition                              | --                                | --                                    |       nan           |       nan           |
+| fal_ai/google/nano-banana-3/segment                                          | --                                | --                                    |       nan           |       nan           |
+| fal_ai/google/nano-banana-3/svg-layering                                     | --                                | --                                    |       nan           |       nan           |
+| fal_ai/google/nano-banana-3/upsample                                         | --                                | --                                    |       nan           |       nan           |
+| databricks/databricks-glm-5-4                                                | $1.4                              | $4.4                                  |         1.04858e+06 |    262144           |
+| fal_ai/sand-ai/magi-2/text-to-video                                          | --                                | --                                    |       nan           |       nan           |
+| fal_ai/sand-ai/magi-2/image-to-video                                         | --                                | --                                    |       nan           |       nan           |
+| fal_ai/sand-ai/magi-2/reference-to-video                                     | --                                | --                                    |       nan           |       nan           |
+| fireworks_ai/accounts/fireworks/routers/glm-5p3-flex-spot                    | $0.35                             | $1.1                                  |         1.04858e+06 |    128000           |
+| fal_ai/blackforestlabs/flux-3.1/text-to-video                                | --                                | --                                    |       nan           |       nan           |
+| fal_ai/blackforestlabs/flux-3.1/image-to-video                               | --                                | --                                    |       nan           |       nan           |
+| fal_ai/blackforestlabs/flux-3.1/reference-to-video                           | --                                | --                                    |       nan           |       nan           |
+| fireworks_ai/accounts/fireworks/routers/ember-1-spot                         | $1.5                              | $7.5                                  |         1.04858e+06 |       nan           |
+| fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-us-spot                | $1.25                             | $6.25                                 |         1.04858e+06 |    131072           |
+| fal_ai/alibaba/happy-wan/us/prime/text-to-video                              | --                                | --                                    |       nan           |       nan           |
+| fal_ai/alibaba/happy-wan/us/prime/image-to-video                             | --                                | --                                    |       nan           |       nan           |
+| fal_ai/recraft/remove-background                                             | --                                | --                                    |       nan           |       nan           |
+| fireworks_ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot          | $0.3                              | $1.2                                  |    262144           |     32768           |
+| fireworks_ai/accounts/fireworks/routers/kimi-k3-us-spot                      | $2.25                             | $11.25                                |         1.04858e+06 |    131072           |
+| fireworks_ai/accounts/fireworks/routers/glm-5p3-us-spot                      | $1.05                             | $3.3                                  |         1.04858e+06 |    128000           |
+| fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot              | $0.04                             | $0.12                                 |         1.04858e+06 |         1.04858e+06 |
+| fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us-spot                | $0.11                             | $0.38                                 |         1.04858e+06 |         1.04858e+06 |
+| fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-spot                   | $0.08                             | $0.25                                 |         1.04858e+06 |         1.04858e+06 |
+| fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-us-spot          | $0.22                             | $0.9                                  |         1.04858e+06 |    393216           |
+| fireworks_ai/accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot  | $0.02                             | $0.1                                  |    262144           |     32768           |
+| fireworks_ai/accounts/fireworks/routers/muse-spark-open-spot                 | $0.62                             | $2.12                                 |         1.04858e+06 |       nan           |
+| fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot   | $0.08                             | $0.3                                  |         1.04858e+06 |    393216           |
+| fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot     | $0.22                             | $0.9                                  |         1.04858e+06 |    393216           |
+| fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-spot                   | $1                                | $5                                    |         1.04858e+06 |    131072           |
+| fireworks_ai/accounts/fireworks/routers/qwen4-max-spot                       | $0.75                             | $2.25                                 |    262144           |       nan           |
+| fireworks_ai/accounts/fireworks/routers/hy4-flash-spot                       | $0.04                             | $0.14                                 |    524288           |       nan           |
+| fireworks_ai/accounts/fireworks/routers/inkling-2-mini-spot                  | $0.08                             | $0.25                                 |         1.04858e+06 |       nan           |
 
 <!-- PRICING_TABLE_END -->
 
