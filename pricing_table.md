@@ -8652,7 +8652,7 @@
 | volcengine/seedream-4-0-250828                                               | --                                | --                                    |       nan           |       nan           |
 | volcengine/doubao-seedream-5-5-261028                                        | --                                | --                                    |       nan           |       nan           |
 | databricks/system.ai.gemini-4-neon                                           | $3.75                             | $18.75                                |         1.04858e+06 |         1.04858e+06 |
-| databricks/databricks-kimi-k3-1-pro-fast                                     | $2                                | $10                                   |         1.04858e+06 |         1.04858e+06 |
+| databricks/databricks-kimi-k3-1-pro-fast                                     | $4                                | $20                                   |         1.04858e+06 |         1.04858e+06 |
 | azure_ai/gpt-6.2-astra                                                       | $8                                | $40                                   |    922000           |    128000           |
 | azure_ai/gpt-6.2-sol                                                         | $2                                | $10                                   |    922000           |    128000           |
 | azure_ai/gpt-image-2.5-flare                                                 | $5                                | --                                    |       nan           |       nan           |
@@ -8953,3 +8953,11 @@
 | fireworks_ai/accounts/fireworks/routers/qwen4-max-spot                       | $0.75                             | $2.25                                 |    262144           |       nan           |
 | fireworks_ai/accounts/fireworks/routers/hy4-flash-spot                       | $0.04                             | $0.14                                 |    524288           |       nan           |
 | fireworks_ai/accounts/fireworks/routers/inkling-2-mini-spot                  | $0.08                             | $0.25                                 |         1.04858e+06 |       nan           |
+| fal_ai/alibaba/happy-wan/prime/image-to-video                                | --                                | --                                    |       nan           |       nan           |
+| fal_ai/alibaba/happy-wan/prime/text-to-video                                 | --                                | --                                    |       nan           |       nan           |
+| gemini/gemini-transcribe-1                                                   | $1.25                             | $7.5                                  |         1.04858e+06 |    262144           |
+| gemini/gemini-transcribe-live-1                                              | $2.5                              | $15                                   |     32768           |      8192           |
+| fal_ai/blackforestlabs/flux-3.1/fast/text-to-video                           | --                                | --                                    |       nan           |       nan           |
+| fal_ai/blackforestlabs/flux-3.1/fast/image-to-video                          | --                                | --                                    |       nan           |       nan           |
+| fal_ai/blackforestlabs/flux-3.1/fast/reference-to-video                      | --                                | --                                    |       nan           |       nan           |
+| together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot                        | $0.2                              | $0.8                                  |         1.04858e+06 |         1.04858e+06 |
