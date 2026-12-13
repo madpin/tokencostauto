@@ -9105,6 +9105,7 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | us.openai.gpt-6.3-astra                                                      | $8.8                              | $44                                   |    922000           |    128000           |
 | chatgpt/gpt-6.3-astra                                                        | --                                | --                                    |    922000           |    128000           |
 | openai/gpt-6.3-astra                                                         | $8                                | $40                                   |    922000           |    128000           |
+| resetdata/deepseek/deepseek-v4.1-flash                                       | $0.14                             | $0.58                                 |         1.04858e+06 |     65536           |
 
 <!-- PRICING_TABLE_END -->
 
