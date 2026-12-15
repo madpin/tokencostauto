@@ -9106,6 +9106,13 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | chatgpt/gpt-6.3-astra                                                        | --                                | --                                    |    922000           |    128000           |
 | openai/gpt-6.3-astra                                                         | $8                                | $40                                   |    922000           |    128000           |
 | resetdata/deepseek/deepseek-v4.1-flash                                       | $0.14                             | $0.58                                 |         1.04858e+06 |     65536           |
+| nvidia_nim/qwen/qwen4-35b-a3b                                                | --                                | --                                    |         1.04858e+06 |         1.04858e+06 |
+| vertex_ai/gemini-transcribe-1                                                | $1.25                             | $7.5                                  |         1.04858e+06 |    262144           |
+| vertex_ai/gemini-transcribe-live-1                                           | $2.5                              | $15                                   |     32768           |      8192           |
+| baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214                                 | $0.3                              | $1.2                                  |         1.04858e+06 |    262144           |
+| fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1214              | $0.15                             | $0.6                                  |         1.04858e+06 |    393216           |
+| fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us          | $0.19                             | $0.75                                 |         1.04858e+06 |    393216           |
+| fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast   | $0.38                             | $1.5                                  |         1.04858e+06 |    393216           |
 
 <!-- PRICING_TABLE_END -->
 
