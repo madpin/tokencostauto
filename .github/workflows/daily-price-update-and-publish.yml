@@ -3,102 +3,112 @@ name: Daily Price Update and Publish
 on:
   schedule:
     - cron: '0 0 * * *'  # Run at midnight UTC daily
-  workflow_dispatch:  # Allow manual trigger
+  workflow_dispatch:
+    inputs:
+      publish_current:
+        description: 'Skip the price update and publish the current main to PyPI'
+        type: boolean
+        default: false
 
 jobs:
   update-prices:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      pull-requests: write
       id-token: write
-      packages: write
 
     steps:
     - uses: actions/checkout@v4
       with:
         fetch-depth: 0
-        
+
     - name: Set up Git config
       run: |
         git config --global user.name "GitHub Actions Bot"
         git config --global user.email "actions@github.com"
-    
+
     - name: Set up Python
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v5
       with:
         python-version: '3.11'
-        
+
     - name: Install dependencies
       run: |
         python -m pip install --upgrade pip
         pip install -e ".[dev]"
         pip install build semver twine
-        
+
     - name: Update prices
+      if: ${{ !inputs.publish_current }}
       run: python update_prices.py
-      
+
     - name: Check for changes
       id: git-check
       run: |
         git status --porcelain
         echo "count=$(git status --porcelain | wc -l | xargs)" >> $GITHUB_OUTPUT
-        
-    - name: Get current date
-      id: date
-      if: steps.git-check.outputs.count != '0'
-      run: echo "date=$(date +'%Y-%m-%d')" >> $GITHUB_OUTPUT
-      
+
+    - name: Decide whether to publish
+      id: plan
+      run: |
+        if [ "${{ inputs.publish_current }}" = "true" ] || [ "${{ steps.git-check.outputs.count }}" != "0" ]; then
+          echo "publish=true" >> $GITHUB_OUTPUT
+        else
+          echo "publish=false" >> $GITHUB_OUTPUT
+        fi
+
     - name: Bump package version
       id: bump-version
-      if: steps.git-check.outputs.count != '0'
+      if: ${{ !inputs.publish_current && steps.git-check.outputs.count != '0' }}
       run: |
-        # Call the bump_version.py script
         NEW_VERSION=$(python bump_version.py patch | tail -n 1)
         echo "new_version=$NEW_VERSION" >> $GITHUB_OUTPUT
-        
+
+    - name: Get package version
+      id: version
+      if: steps.plan.outputs.publish == 'true'
+      run: |
+        VERSION=$(python -c "import tomllib;print(tomllib.load(open('pyproject.toml','rb'))['project']['version'])")
+        echo "version=$VERSION" >> $GITHUB_OUTPUT
+        echo "date=$(date +'%Y-%m-%d')" >> $GITHUB_OUTPUT
+
     - name: Commit and push changes
-      if: steps.git-check.outputs.count != '0'
+      if: ${{ !inputs.publish_current && steps.git-check.outputs.count != '0' }}
       run: |
         git add .
-        git commit -m "chore: Update token prices (${{ steps.date.outputs.date }})" || echo "No changes to commit"
-        git push origin HEAD:main || echo "Nothing to push"
-        
-    - name: Create Release
-      if: steps.git-check.outputs.count != '0'
+        git commit -m "chore: Update token prices (${{ steps.version.outputs.date }})"
+        git push origin HEAD:main
+
+    - name: Build package
+      if: steps.plan.outputs.publish == 'true'
+      run: python -m build
+
+    - name: Check built distributions
+      if: steps.plan.outputs.publish == 'true'
+      run: |
+        twine check dist/*
+        ls -la dist/
+
+    # Publish before releasing so a failed PyPI upload does not leave a
+    # GitHub release with no matching PyPI version.
+    - name: Publish package to PyPI
+      if: steps.plan.outputs.publish == 'true'
+      uses: pypa/gh-action-pypi-publish@release/v1
+      with:
+        skip-existing: true
+
+    - name: Create GitHub Release
+      if: steps.plan.outputs.publish == 'true'
       env:
         GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       run: |
-        gh release create v${{ steps.bump-version.outputs.new_version }} \
-          --title "Release v${{ steps.bump-version.outputs.new_version }}" \
-          --notes "Automated release for price updates on ${{ steps.date.outputs.date }}\n\nThis release contains updated token prices from the latest API data." \
-          --generate-notes
-        
-    - name: Build package
-      if: steps.git-check.outputs.count != '0'
-      run: python -m build
-      
-    - name: Check built distributions
-      if: steps.git-check.outputs.count != '0'
-      run: |
-        python -m pip install --upgrade twine
-        twine check dist/*
-        ls -la dist/
-    
-    - name: Upload dists to GitHub Release
-      if: steps.git-check.outputs.count != '0'
-      uses: softprops/action-gh-release@v1
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      with:
-        files: dist/*
-        tag_name: v${{ steps.bump-version.outputs.new_version }}
-        name: Release v${{ steps.bump-version.outputs.new_version }}
-        body: |
-          Automated release for price updates on ${{ steps.date.outputs.date }}
-          This release contains updated token prices from the latest API data.
-          
-    - name: Publish package to PyPI
-      if: steps.git-check.outputs.count != '0'
-      uses: pypa/gh-action-pypi-publish@release/v1
-      # password input removed for trusted publishing
+        TAG="v${{ steps.version.outputs.version }}"
+        if gh release view "$TAG" >/dev/null 2>&1; then
+          gh release upload "$TAG" dist/* --clobber
+        else
+          gh release create "$TAG" dist/* \
+            --title "Release $TAG" \
+            --target main \
+            --notes "Automated release for price updates on ${{ steps.version.outputs.date }}." \
+            --generate-notes
+        fi
