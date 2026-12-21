@@ -9115,3 +9115,5 @@
 | wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214                                   | $0.15                             | $0.6                                  |         1.049e+06   |         1.04858e+06 |
 | openai/gpt-live-1.2                                                          | --                                | --                                    |       nan           |       nan           |
 | fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast              | $0.15                             | $0.5                                  |         1.04858e+06 |         1.04858e+06 |
+| bivia/dec-1                                                                  | $0.04                             | $0                                    |       nan           |       nan           |
+| bivia/bivia                                                                  | $0.04                             | $0                                    |       nan           |       nan           |
