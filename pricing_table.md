@@ -3793,7 +3793,7 @@
 | dashscope/qwen-image-3.0                                                     | --                                | --                                    |       nan           |       nan           |
 | dashscope/qwen-image-3.0-pro                                                 | --                                | --                                    |       nan           |       nan           |
 | databricks/databricks-glm-5-2                                                | $1.4                              | $4.4                                  |         1e+06       |    131072           |
-| databricks/databricks-kimi-k3                                                | $3                                | $15                                   |         1e+06       |         1.04858e+06 |
+| databricks/databricks-kimi-k3                                                | $3                                | $15                                   |         1.04858e+06 |         1.04858e+06 |
 | fireworks_ai/accounts/fireworks/models/deepseek-v4-pro-0813                  | $1.32                             | $3.96                                 |         1.04858e+06 |    131072           |
 | gemini-live-2.5-flash-native-audio                                           | $0.5                              | $2                                    |    131072           |     65536           |
 | mistral/ministral-14b-2512                                                   | $0.2                              | $0.2                                  |    262144           |    262144           |
@@ -5596,7 +5596,7 @@
 | baseten/reflection/Beam-1.0                                                  | $0.4                              | $1.2                                  |         1.04858e+06 |    131072           |
 | nebius/reflection/beam                                                       | $0.25                             | $1                                    |         1.04858e+06 |         1.04858e+06 |
 | databricks/system.ai.deepseek-v4-flash-0731                                  | --                                | --                                    |       nan           |       nan           |
-| databricks/system.ai.kimi-k3                                                 | $3                                | $15                                   |         1e+06       |         1.04858e+06 |
+| databricks/system.ai.kimi-k3                                                 | $3                                | $15                                   |         1.04858e+06 |         1.04858e+06 |
 | perplexity/pplx-decider-v1.2                                                 | $0.02                             | $0                                    |    262144           |       nan           |
 | perplexity/pplx-decider-latest                                               | --                                | --                                    |       nan           |       nan           |
 | perplexity/pplx-decider-flash-v1.2                                           | $0.01                             | $0                                    |    262144           |       nan           |
@@ -8620,7 +8620,7 @@
 | gpt-6.2-sol-healthcare                                                       | $2                                | $10                                   |    922000           |    128000           |
 | gpt-6-astra-healthcare                                                       | $10                               | $50                                   |    922000           |    128000           |
 | gpt-6.1-sol-healthcare                                                       | $2                                | $10                                   |    922000           |    128000           |
-| fireworks_ai/accounts/fireworks/models/qwen4-max                             | $1.5                              | $4.5                                  |    262144           |       nan           |
+| fireworks_ai/accounts/fireworks/models/qwen4-max                             | $1.5                              | $4.5                                  |         1.04858e+06 |       nan           |
 | fireworks_ai/accounts/fireworks/models/hy4-flash                             | $0.07                             | $0.28                                 |    524288           |       nan           |
 | huawei_maas/glm-5.3                                                          | $1.4                              | $4.4                                  |         1e+06       |    128000           |
 | huawei_maas/glm-5.2                                                          | $1.4                              | $4.4                                  |         1e+06       |    128000           |
@@ -8950,7 +8950,7 @@
 | fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot   | $0.08                             | $0.3                                  |         1.04858e+06 |    393216           |
 | fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot     | $0.22                             | $0.9                                  |         1.04858e+06 |    393216           |
 | fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-spot                   | $1                                | $5                                    |         1.04858e+06 |    131072           |
-| fireworks_ai/accounts/fireworks/routers/qwen4-max-spot                       | $0.75                             | $2.25                                 |    262144           |       nan           |
+| fireworks_ai/accounts/fireworks/routers/qwen4-max-spot                       | $0.75                             | $2.25                                 |         1.04858e+06 |       nan           |
 | fireworks_ai/accounts/fireworks/routers/hy4-flash-spot                       | $0.04                             | $0.14                                 |    524288           |       nan           |
 | fireworks_ai/accounts/fireworks/routers/inkling-2-mini-spot                  | $0.08                             | $0.25                                 |         1.04858e+06 |       nan           |
 | fal_ai/alibaba/happy-wan/prime/image-to-video                                | --                                | --                                    |       nan           |       nan           |
@@ -9164,3 +9164,21 @@
 | fireworks_ai/accounts/fireworks/routers/minimax-m3p1-flash-spot              | $0.08                             | $0.3                                  |         1.04858e+06 |         1.04858e+06 |
 | openai/gpt-6.3-astra-law                                                     | $8                                | $40                                   |    922000           |    128000           |
 | openai/gpt-6.2-cyber                                                         | $40                               | $200                                  |    922000           |    128000           |
+| azure/gpt-image-2.6-sunburst                                                 | $5                                | --                                    |       nan           |       nan           |
+| azure/gpt-image-2.6-flare                                                    | $5                                | --                                    |       nan           |       nan           |
+| vertex_ai/claude-opus-5-6                                                    | $4                                | $20                                   |         1e+06       |    128000           |
+| vertex_ai/claude-opus-5-6@default                                            | $4                                | $20                                   |         1e+06       |    128000           |
+| vertex_ai/claude-sonnet-5-6                                                  | $2                                | $10                                   |         1e+06       |    128000           |
+| vertex_ai/claude-sonnet-5-6@default                                          | $2                                | $10                                   |         1e+06       |    128000           |
+| anthropic_google_cloud/claude-opus-5-6                                       | $4                                | $20                                   |         1e+06       |    128000           |
+| anthropic_google_cloud/claude-sonnet-5-6                                     | $2                                | $10                                   |         1e+06       |    128000           |
+| fal_ai/bytedance/seedance-2.6/flash/text-to-video                            | --                                | --                                    |       nan           |       nan           |
+| fal_ai/bytedance/seedance-2.6/flash/image-to-video                           | --                                | --                                    |       nan           |       nan           |
+| databricks/system.ai.claude-opus-5-6                                         | $4                                | $20                                   |         1e+06       |    128000           |
+| databricks/system.ai.claude-sonnet-5-6                                       | $2                                | $10                                   |         1e+06       |    128000           |
+| databricks/system.ai.gemini-helium                                           | $1.5                              | $7.5                                  |         1.04858e+06 |         1.04858e+06 |
+| fal_ai/ideogram/v4.6/layerize                                                | --                                | --                                    |       nan           |       nan           |
+| fal_ai/mirelo-ai/sfx2.1/video-to-video                                       | --                                | --                                    |       nan           |       nan           |
+| fal_ai/mirelo-ai/sfx2.1/video-to-video/mono                                  | --                                | --                                    |       nan           |       nan           |
+| mistral/deepseek-v4-1-flash-1214                                             | $0.3                              | $1.2                                  |         1.04858e+06 |    131072           |
+| fal_ai/comfy-org/tatami/image-to-material                                    | --                                | --                                    |       nan           |       nan           |
