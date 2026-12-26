@@ -4593,7 +4593,7 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | vertex_ai/xai/grok-4.3                                                       | $1.25                             | $2.5                                  |    200000           |    200000           |
 | vertex_ai/xai/grok-4.6                                                       | $2                                | $6                                    |    524288           |    524288           |
 | voyage/voyage-multilingual-2                                                 | $0.12                             | $0                                    |     32000           |       nan           |
-| bedrock_mantle/openai.gpt-daybreak-blue-5.6-sol                              | $4.4                              | $22                                   |    922000           |    128000           |
+| bedrock_mantle/openai.gpt-daybreak-blue-5.6-sol                              | $5.5                              | $33                                   |    922000           |    128000           |
 | bedrock_mantle/openai.gpt-6-astra                                            | $11                               | $55                                   |    922000           |    128000           |
 | us.openai.gpt-6-astra                                                        | $11                               | $55                                   |    922000           |    128000           |
 | global.openai.gpt-6-astra                                                    | $10                               | $50                                   |    922000           |    128000           |
@@ -5956,12 +5956,12 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | dashscope/qwen-audio-3.0-tts-plus                                            | --                                | --                                    |       nan           |       nan           |
 | dashscope/qwen-audio-3.0-tts-flash                                           | --                                | --                                    |       nan           |       nan           |
 | zai/glm-5v-turbo                                                             | $1.2                              | $4                                    |    200000           |    128000           |
-| soniox/stt-rt-v5                                                             | --                                | --                                    |       nan           |       nan           |
-| soniox/stt-rt-preview                                                        | --                                | --                                    |       nan           |       nan           |
-| soniox/stt-rt-preview-v2                                                     | --                                | --                                    |       nan           |       nan           |
-| soniox/stt-rt-v3                                                             | --                                | --                                    |       nan           |       nan           |
-| soniox/stt-rt-v3-preview                                                     | --                                | --                                    |       nan           |       nan           |
-| soniox/stt-rt-v4                                                             | --                                | --                                    |       nan           |       nan           |
+| soniox/stt-rt-v5                                                             | $4                                | --                                    |       nan           |       nan           |
+| soniox/stt-rt-preview                                                        | $4                                | --                                    |       nan           |       nan           |
+| soniox/stt-rt-preview-v2                                                     | $4                                | --                                    |       nan           |       nan           |
+| soniox/stt-rt-v3                                                             | $4                                | --                                    |       nan           |       nan           |
+| soniox/stt-rt-v3-preview                                                     | $4                                | --                                    |       nan           |       nan           |
+| soniox/stt-rt-v4                                                             | $4                                | --                                    |       nan           |       nan           |
 | eu_jev/eu-jeff-1.0.0                                                         | $0.04                             | $0                                    |     32768           |       nan           |
 | eu_jev/eu-jeff-latest                                                        | $0.04                             | $0                                    |     32768           |       nan           |
 | clf_ai_gateway/glm-5.3                                                       | $0.56                             | $1.76                                 |         1.04858e+06 |    131072           |
@@ -7557,7 +7557,7 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | nace/drex-max-v1.1                                                           | $0.03                             | $0                                    |    262144           |       nan           |
 | vertex_ai/deep-research-preview-04-2026                                      | $2                                | $12                                   |       nan           |       nan           |
 | soniox/stt-async-v6                                                          | --                                | --                                    |      8000           |      8000           |
-| soniox/stt-rt-v6                                                             | --                                | --                                    |       nan           |       nan           |
+| soniox/stt-rt-v6                                                             | $4                                | --                                    |       nan           |       nan           |
 | deepinfra/zai-org/GLM-5.3-Flash                                              | $0.15                             | $0.5                                  |         1.04858e+06 |         1.04858e+06 |
 | deepinfra/XiaomiMiMo/MiMo-V2.6-Flash                                         | $0.14                             | $0.28                                 |         1.04858e+06 |       nan           |
 | deepinfra/nvidia/NVIDIA-Nemotron-3.5-Super-VL                                | $0.15                             | $0.5                                  |    262144           |       nan           |
@@ -7571,8 +7571,8 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | fal_ai/bytedance/seedream/v5/pro/us/edit                                     | --                                | --                                    |       nan           |       nan           |
 | fal_ai/bytedance/seedream/v5/pro/us/text-to-image                            | --                                | --                                    |       nan           |       nan           |
 | dashscope/qwen4-max                                                          | $1.5                              | $4.5                                  |    991808           |    131072           |
-| us.openai.gpt-daybreak-blue-5.6-sol                                          | $4.4                              | $22                                   |    922000           |    128000           |
-| global.openai.gpt-daybreak-blue-5.6-sol                                      | $4                                | $20                                   |    922000           |    128000           |
+| us.openai.gpt-daybreak-blue-5.6-sol                                          | $5.5                              | $33                                   |    922000           |    128000           |
+| global.openai.gpt-daybreak-blue-5.6-sol                                      | $5                                | $30                                   |    922000           |    128000           |
 | us.openai.gpt-5.6-cyber                                                      | $13.75                            | $82.5                                 |    922000           |    128000           |
 | global.openai.gpt-5.6-cyber                                                  | $12.5                             | $75                                   |    922000           |    128000           |
 | azure/us-gov/gpt-4.1                                                         | $2.75                             | $11                                   |    128000           |     32768           |
@@ -9534,6 +9534,8 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | opencode/whisper-large-v3-turbo                                              | --                                | --                                    |       448           |       448           |
 | opencode_go/kimi-k3.2-flash                                                  | $0.3                              | $1.2                                  |         1.04858e+06 |         1.04858e+06 |
 | fireworks_ai/accounts/fireworks/models/glm-5p4                               | $1.4                              | $4.4                                  |         1.04858e+06 |    128000           |
+| huawei_maas/deepseek-v4.1-flash-1214                                         | $0.3                              | $1.2                                  |         1e+06       |    384000           |
+| fireworks_ai/accounts/fireworks/models/hy4p1-flash                           | $0.07                             | $0.28                                 |    524288           |       nan           |
 
 <!-- PRICING_TABLE_END -->
 
