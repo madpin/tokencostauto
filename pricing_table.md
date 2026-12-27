@@ -9232,9 +9232,9 @@
 | ollama_chat/kimi-k3.1-pro:cloud                                              | $2                                | $10                                   |         1.04858e+06 |       nan           |
 | oathbreaker/oathbreaker-glm-5.3                                              | $3                                | $4                                    |         1.04858e+06 |     32768           |
 | oathbreaker/oathbreaker-glm-5.3-flash                                        | $0.4                              | $1.2                                  |         1.04858e+06 |     32768           |
-| oathbreaker/oathbreaker-deepseek-v4.1-flash                                  | $0.4                              | $1.2                                  |    524288           |     32768           |
-| oathbreaker/oathbreaker-deepseek-v4.1-flash-1214                             | $0.4                              | $1.2                                  |    524288           |     32768           |
-| oathbreaker/oathbreaker-deepseek-v4.1-flash-fast                             | $0.5                              | $1.5                                  |    524288           |     32768           |
+| oathbreaker/oathbreaker-deepseek-v4.1-flash                                  | $0.4                              | $1.2                                  |         1.04858e+06 |     32768           |
+| oathbreaker/oathbreaker-deepseek-v4.1-flash-1214                             | $0.4                              | $1.2                                  |         1.04858e+06 |     32768           |
+| oathbreaker/oathbreaker-deepseek-v4.1-flash-fast                             | $0.5                              | $1.5                                  |         1.04858e+06 |     32768           |
 | oathbreaker/oathbreaker-kimi-k3.1-pro                                        | $4.5                              | $7                                    |    524288           |     24576           |
 | oathbreaker/oathbreaker-qwen4-35b-a3b                                        | $0.16                             | $0.48                                 |    524288           |     24576           |
 | fal_ai/meshy/v7.5/text-to-3d                                                 | --                                | --                                    |       nan           |       nan           |
@@ -9408,3 +9408,4 @@
 | fireworks_ai/accounts/fireworks/models/glm-5p4                               | $1.4                              | $4.4                                  |         1.04858e+06 |    128000           |
 | huawei_maas/deepseek-v4.1-flash-1214                                         | $0.3                              | $1.2                                  |         1e+06       |    384000           |
 | fireworks_ai/accounts/fireworks/models/hy4p1-flash                           | $0.07                             | $0.28                                 |    524288           |       nan           |
+| lyceum/z-ai/glm-5.4                                                          | $1.4                              | $4.4                                  |         1.04858e+06 |    131072           |
