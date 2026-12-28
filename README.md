@@ -2070,7 +2070,7 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | azure/claude-sonnet-4-5                                                      | $3                                | $15                                   |    200000           |     64000           |
 | vertex_ai/claude-opus-4-5                                                    | $5                                | $25                                   |    200000           |     64000           |
 | vertex_ai/claude-opus-4-5@20251101                                           | $5                                | $25                                   |    200000           |     64000           |
-| embed-multilingual-light-v3.0                                                | $100                              | $0                                    |       512           |       nan           |
+| embed-multilingual-light-v3.0                                                | $0.1                              | $0                                    |       512           |       nan           |
 | fireworks_ai/accounts/fireworks/models/glm-4p6                               | $0.55                             | $2.19                                 |    202752           |    202800           |
 | openrouter/anthropic/claude-opus-4.5                                         | $5                                | $25                                   |    200000           |     64000           |
 | watsonx/whisper-large-v3-turbo                                               | --                                | --                                    |       nan           |       nan           |
@@ -9537,6 +9537,19 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | huawei_maas/deepseek-v4.1-flash-1214                                         | $0.3                              | $1.2                                  |         1e+06       |    384000           |
 | fireworks_ai/accounts/fireworks/models/hy4p1-flash                           | $0.07                             | $0.28                                 |    524288           |       nan           |
 | lyceum/z-ai/glm-5.4                                                          | $1.4                              | $4.4                                  |         1.04858e+06 |    131072           |
+| perplexity/perplexity/hydra-1-flash                                          | $0.15                             | $0.5                                  |         1.04858e+06 |    128000           |
+| perplexity/anthropic/claude-opus-5-6                                         | $4                                | $20                                   |       nan           |       nan           |
+| perplexity/openai/gpt-6.3-astra                                              | $8                                | $40                                   |       nan           |       nan           |
+| perplexity/google/gemini-helium                                              | $1.5                              | $7.5                                  |       nan           |       nan           |
+| perplexity/guardian-1-decider                                                | $0.02                             | $0                                    |    262144           |       nan           |
+| perplexity/guardian-decider-latest                                           | --                                | --                                    |       nan           |       nan           |
+| opencode/gemini-decision-1                                                   | $0.1                              | $0                                    |    262144           |       nan           |
+| opencode/gemini-decision-2                                                   | $0.1                              | $0                                    |    262144           |       nan           |
+| opencode/gpt-6-luna-decision                                                 | $0.1                              | $0                                    |    922000           |    128000           |
+| opencode/jev-1.13                                                            | $0.04                             | $0                                    |     64000           |       nan           |
+| opencode/jev-1.13-free                                                       | $0                                | $0                                    |     64000           |       nan           |
+| opencode/jev-1.14                                                            | $0.04                             | $0                                    |     64000           |       nan           |
+| opencode/jev-1.16                                                            | $0.02                             | $0                                    |     64000           |       nan           |
 
 <!-- PRICING_TABLE_END -->
 
