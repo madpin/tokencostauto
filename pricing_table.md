@@ -9065,7 +9065,7 @@
 | anthropic_google_cloud/claude-haiku-latest                                   | --                                | --                                    |       nan           |       nan           |
 | baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast                            | $0.5                              | $2                                    |         1.04858e+06 |    262144           |
 | together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214                             | $0.24                             | $0.96                                 |         1.04858e+06 |         1.04858e+06 |
-| together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot                        | $0.06                             | $0.24                                 |         1.04858e+06 |         1.04858e+06 |
+| together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot                        | $0.08                             | $0.3                                  |         1.04858e+06 |         1.04858e+06 |
 | fireworks_ai/accounts/fireworks/models/minimax-m4                            | $0.8                              | $3.1                                  |         1.04858e+06 |         1.04858e+06 |
 | cohere/parse-v5.1                                                            | --                                | --                                    |      8192           |       nan           |
 | crusoe/deepseek-ai/DeepSeek-V4.1-Flash                                       | $0.29                             | $1.2                                  |         1.04858e+06 |       nan           |
@@ -9422,3 +9422,11 @@
 | opencode/jev-1.13-free                                                       | $0                                | $0                                    |     64000           |       nan           |
 | opencode/jev-1.14                                                            | $0.04                             | $0                                    |     64000           |       nan           |
 | opencode/jev-1.16                                                            | $0.02                             | $0                                    |     64000           |       nan           |
+| gradium/stt-translate                                                        | --                                | --                                    |       nan           |       nan           |
+| fireworks_ai/accounts/fireworks/routers/glm-5p4-spot                         | $0.7                              | $2.2                                  |         1.04858e+06 |    128000           |
+| wandb/thinkingmachines/Inkling-2-Small                                       | $0.3                              | $1                                    |         1.04858e+06 |         1.04858e+06 |
+| databricks/system.ai.claude-fable-5-1-pre-efs-zdr                            | $10                               | $50                                   |         1e+06       |    128000           |
+| databricks/system.ai.claude-fable-5-2-pre-efs-zdr                            | $8                                | $40                                   |         1e+06       |    128000           |
+| fal_ai/krea/v2/large/image-to-image                                          | --                                | --                                    |       nan           |       nan           |
+| fal_ai/krea/v2/medium/image-to-image                                         | --                                | --                                    |       nan           |       nan           |
+| fal_ai/krea/v2/medium/turbo/image-to-image                                   | --                                | --                                    |       nan           |       nan           |
