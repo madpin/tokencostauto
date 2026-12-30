@@ -9558,6 +9558,11 @@ Units denominated in USD. All prices can be located in `model_prices.json`.
 | fal_ai/krea/v2/large/image-to-image                                          | --                                | --                                    |       nan           |       nan           |
 | fal_ai/krea/v2/medium/image-to-image                                         | --                                | --                                    |       nan           |       nan           |
 | fal_ai/krea/v2/medium/turbo/image-to-image                                   | --                                | --                                    |       nan           |       nan           |
+| oathbreaker/oathbreaker-hy4.1-flash                                          | $0.16                             | $0.48                                 |    356882           |     32768           |
+| replicate/ideogram-ai/ideogram-v4-turbo                                      | --                                | --                                    |       nan           |       nan           |
+| replicate/recraft-ai/recraft-v4-styles                                       | --                                | --                                    |       nan           |       nan           |
+| replicate/recraft-ai/recraft-v4-styles-svg                                   | --                                | --                                    |       nan           |       nan           |
+| fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast            | $3.12                             | $10.62                                |         1.04858e+06 |       nan           |
 
 <!-- PRICING_TABLE_END -->
 
