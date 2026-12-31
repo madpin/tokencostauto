@@ -9435,3 +9435,14 @@
 | replicate/recraft-ai/recraft-v4-styles                                       | --                                | --                                    |       nan           |       nan           |
 | replicate/recraft-ai/recraft-v4-styles-svg                                   | --                                | --                                    |       nan           |       nan           |
 | fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast            | $3.12                             | $10.62                                |         1.04858e+06 |       nan           |
+| gnani/evon-v3.5                                                              | $0.15                             | $0.59                                 |     63488           |     16384           |
+| oathbreaker/oathbreaker-muse-glimmer-1.5                                     | $0.16                             | $0.48                                 |    131072           |     20480           |
+| fireworks_ai/accounts/fireworks/models/drex                                  | $0.04                             | $0                                    |    262144           |       nan           |
+| nebius/deepseek-ai/DeepSeek-V4.1-Flash-1214                                  | $0.3                              | $1.2                                  |         1.04858e+06 |       nan           |
+| fireworks_ai/accounts/fireworks/models/ultramarine-1p5-flash                 | $0.3                              | $1                                    |         1.04858e+06 |       nan           |
+| fireworks_ai/accounts/fireworks/models/kimi-k3p2-flash                       | $0.3                              | $1.2                                  |         1.04858e+06 |       nan           |
+| fireworks_ai/accounts/fireworks/models/nemotron-3p5-super-vl                 | $0.2                              | $0.5                                  |         1.04858e+06 |       nan           |
+| fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-us                   | $0.38                             | $1.5                                  |         1.04858e+06 |       nan           |
+| fal_ai/alibaba/qwen-image-3.5/text-to-image                                  | --                                | --                                    |       nan           |       nan           |
+| fal_ai/alibaba/qwen-image-3.5/edit                                           | --                                | --                                    |       nan           |       nan           |
+| fal_ai/speridlabs/mundus-pro                                                 | --                                | --                                    |       nan           |       nan           |
